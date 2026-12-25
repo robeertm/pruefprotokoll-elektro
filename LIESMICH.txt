@@ -1,0 +1,34 @@
+Prüfprotokoll Elektroprüfung – Version 1.76.0
+© 2026 Robert Manuwald
+
+SO STARTEST DU DAS PROGRAMM (Windows, macOS, Linux):
+1) Diesen Ordner irgendwohin entpacken (z. B. auf den Desktop).
+2) Doppelklick auf "Prüfprotokoll Elektroprüfung.html".
+   Das Programm öffnet sich im Browser (Edge/Chrome/Firefox/Safari) und läuft
+   sofort – auch ohne Internet. Keine Installation nötig, auf jedem System.
+
+SYSTEMVORAUSSETZUNGEN:
+- Windows, macOS oder Linux mit einem aktuellen Browser (Edge, Chrome, Firefox oder
+  Safari). Kein Internet, keine Installation, kein Server nötig.
+- iPad und iPhone: Die Datei lässt sich in der Dateien-App nicht öffnen (dort
+  werden die Skripte der Seite nicht ausgeführt, du sähest nur eine leere Seite).
+  Ein geprüfter Weg für das iPad ist derzeit NICHT vorgesehen; Näheres steht in
+  der README. Bitte arbeite am Rechner.
+
+DATEN:
+- Alle Eingaben werden nur lokal in DEINEM Browser gespeichert.
+- Die Kundendatenbank ist bei Auslieferung leer.
+
+LIZENZ (wichtig):
+- Ohne Lizenzschlüssel läuft das Programm nur als Testversion: Ansehen und
+  Eingeben ist möglich, aber Drucken/PDF, Speichern und Export sind gesperrt.
+- Zum Freischalten oben auf "Lizenz & Updates" klicken und den erhaltenen
+  Lizenzschlüssel eintragen. Danach sind die gekauften Module frei
+  (Ortsveränderlich, Ortsfeste, Ortsfeste EX). Deine Eingaben bleiben erhalten.
+
+UPDATES:
+- Im Programm auf "Lizenz & Updates" -> "Auf Updates prüfen".
+- Bei einer neuen Version oben auf "Update-Paket laden": das komplette ZIP
+  wird in den Download-Ordner geladen. Dann entpacken und die Dateien in
+  DIESEN Programm-Ordner kopieren und ersetzen. Wichtig: gleicher Ordner
+  -> deine gespeicherten Eingaben und Kunden bleiben erhalten.
