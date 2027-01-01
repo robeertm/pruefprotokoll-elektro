@@ -1,0 +1,55 @@
+Prüfprotokoll Elektroprüfung – Version 1.104.1
+© 2026 Robert Manuwald
+
+SO STARTEST DU DAS PROGRAMM (Windows, macOS, Linux):
+1) Diesen Ordner irgendwohin entpacken (z. B. auf den Desktop).
+2) Doppelklick auf "Prüfprotokoll Elektroprüfung.html".
+   Das Programm öffnet sich im Browser (Edge/Chrome/Firefox/Safari) und läuft
+   sofort – auch ohne Internet. Keine Installation nötig, auf jedem System.
+
+ERSTE SCHRITTE: "Kurzanleitung.html" doppelklicken (mit Bildern, auch zum
+Ausdrucken).
+
+SYSTEMVORAUSSETZUNGEN:
+- Windows, macOS oder Linux mit einem aktuellen Browser (Edge, Chrome, Firefox oder
+  Safari). Kein Internet, keine Installation, kein Server nötig.
+- iPad und iPhone: Die Datei lässt sich in der Dateien-App nicht öffnen (dort
+  werden die Skripte der Seite nicht ausgeführt, du sähest nur eine leere Seite).
+  Ein geprüfter Weg für das iPad ist derzeit NICHT vorgesehen; Näheres steht in
+  der README. Bitte arbeite am Rechner.
+
+DATEN:
+- Alle Eingaben werden nur lokal in DEINEM Browser gespeichert.
+- Die Kundendatenbank ist bei Auslieferung leer.
+
+LIZENZ (wichtig):
+- Ohne Lizenzschlüssel läuft das Programm nur als Testversion: Ansehen und
+  Eingeben ist möglich, aber Drucken/PDF, Speichern als Datei, CSV-Export und
+  Etiketten sind gesperrt.
+- Zum Freischalten oben auf "Lizenz & Updates" klicken und den erhaltenen
+  Lizenzschlüssel eintragen. Danach sind die gekauften Module frei
+  (Ortsveränderlich, Ortsfeste, Ortsfeste EX). Deine Eingaben bleiben erhalten.
+
+UPDATES:
+- Im Programm auf "Lizenz & Updates" -> "Jetzt auf Updates prüfen".
+- Bei einer neuen Version oben auf das grüne Band tippen und "Sichern und
+  Update laden" wählen: Zuerst wird deine Sicherung gespeichert, dann das
+  komplette ZIP in den Download-Ordner geladen. Dann entpacken und die Dateien in
+  DIESEN Programm-Ordner kopieren und ersetzen. Wichtig: gleicher Ordner und
+  gleicher Dateiname -> deine gespeicherten Eingaben und Kunden bleiben erhalten.
+
+DATEINAME MIT SELTSAMEN ZEICHEN (z. B. "Pr├╝fprotokoll Elektropr├╝fung.html"):
+- Bis Fassung 1.97.4 hat Windows den Namen beim Entpacken falsch angezeigt.
+  Das Programm selbst ist in Ordnung, deine Daten auch.
+- Beim Austausch von Hand muss die neue Datei genauso heißen wie deine bisherige,
+  auch wenn der Name seltsam aussieht. Firefox speichert die Daten je Dateiname:
+  Unter einem anderen Namen startet das Programm dort zunächst leer.
+  So geht es:
+  1) Im alten Programm auf "Backup" klicken und eine Sicherungsdatei speichern.
+  2) Alte Datei anklicken, F2 drücken, den ganzen Namen kopieren (Strg+A, Strg+C)
+     und ein "_alt" vor ".html" anhängen. Die alte Datei bitte aufheben.
+  3) Neue Datei in denselben Ordner legen, F2 drücken, den kopierten Namen
+     einfügen (Strg+A, Strg+V) und mit der Eingabetaste bestätigen.
+- Startet das Programm doch einmal leer: nichts ist verloren. Gib der alten Datei
+  ihren bisherigen Namen zurück und öffne sie, oder spiele die Sicherungsdatei
+  in der neuen Datei ein.
